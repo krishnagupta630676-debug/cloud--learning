@@ -1,2 +1,3 @@
 # cloud--learning
-cloud computing practices and notes 
+I am a bca student learning cloud computing.This repo has my practice and notes.
+
